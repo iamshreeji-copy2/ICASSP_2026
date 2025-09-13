@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IndicMambaX: Neural Vocoder for Indic Speech Synthesis</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #ffffff;
+        color: #000000;
+        margin: 0;
+        padding: 20px;
+    }
+
+    h1 {
+        text-align: center;
+        color: #1a73e8;
+        margin-bottom: 10px;
+    }
+
+    h2 {
+        color: #1a73e8;
+        text-align: center;
+        margin-top: 40px;
+    }
+
+    a { color: #1a73e8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+    }
+
+    td {
+        padding: 8px;
+        text-align: center;
+        vertical-align: middle;
+        border: 1px solid #ddd;
+    }
+
+    audio {
+        width: 150px;
+    }
+
+    /* Center TOC */
+    .toc ul {
+        list-style: none;
+        padding-left: 0;
+        text-align: center;
+    }
+    .toc ul li {
+        display: inline-block;
+        margin: 0 15px;
+    }
+    .toc ul li a {
+        font-weight: bold;
+    }
+
+    .transcription {
+        font-size: 0.9em;
+        color: #333;
+        margin-top: 5px;
+    }
+</style>
+</head>
+<body>
+
+<h1>IndicMambaX: Explainable, Large-scale Multilingual, Neural Vocoder for Indic Speech Synthesis</h1>
+
+<p>Audio samples from our work on IndicMambaX, a high-quality neural vocoder for Indic languages.</p>
+<p>For details, see the <a href="#">paper</a> or <a href="#">GitHub repository</a>.</p>
+
+<div class="toc">
+    <h2>Contents</h2>
+    <ul>
+        <li><a href="#ss">Indic Dataset</a></li>
+        <li><a href="#ms">Indic Dataset (Unseen Speakers)</a></li>
+<!--         <li><a href="#e2e">End-to-end Speech Synthesis</a></li> -->
+<!--         <li><a href="#as">Ablation Studies</a></li> -->
+    </ul>
+</div>
+
+<!-- ===== Single Speaker Section ===== -->
+<a name="ss"><h2>Indic Dataset</h2></a>
+<table>
+	<tr>
+    <td>GT</td>
+    <td><audio controls src="samples/ss/GT/ss_gt_1.wav"></audio><div class="transcription">Hello, this is sample one.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_2.wav"></audio><div class="transcription">This is sample two transcription.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_3.wav"></audio><div class="transcription">Sample three for testing.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_4.wav"></audio><div class="transcription">Fourth audio sample text.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_5.wav"></audio><div class="transcription">Fifth ground truth audio.</div></td>
+</tr>
+<tr>
+    <td>V1</td>
+    <td><audio controls src="samples/ss/GT/ss_gt_1.wav"></audio><div class="transcription">Hello, this is sample one.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_2.wav"></audio><div class="transcription">This is sample two transcription.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_3.wav"></audio><div class="transcription">Sample three for testing.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_4.wav"></audio><div class="transcription">Fourth audio sample text.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_5.wav"></audio><div class="transcription">Fifth ground truth audio.</div></td>
+</tr>
+<tr>
+    <td>V2</td>
+    <td><audio controls src="samples/ss/GT/ss_gt_1.wav"></audio><div class="transcription">Hello, this is sample one.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_2.wav"></audio><div class="transcription">This is sample two transcription.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_3.wav"></audio><div class="transcription">Sample three for testing.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_4.wav"></audio><div class="transcription">Fourth audio sample text.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_5.wav"></audio><div class="transcription">Fifth ground truth audio.</div></td>
+</tr>
+<tr>
+    <td>V3</td>
+    <td><audio controls src="samples/ss/GT/ss_gt_1.wav"></audio><div class="transcription">Hello, this is sample one.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_2.wav"></audio><div class="transcription">This is sample two transcription.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_3.wav"></audio><div class="transcription">Sample three for testing.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_4.wav"></audio><div class="transcription">Fourth audio sample text.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_5.wav"></audio><div class="transcription">Fifth ground truth audio.</div></td>
+</tr>
+<tr>
+    <td>V4</td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_1.wav"></audio><div class="transcription">Hello, this is sample one generated.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_2.wav"></audio><div class="transcription">This is sample two generated.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_3.wav"></audio><div class="transcription">Sample three generated audio.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_4.wav"></audio><div class="transcription">Fourth generated sample.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_5.wav"></audio><div class="transcription">Fifth generated audio sample.</div></td>
+</tr>
+<tr>
+    <td>IndicMambaX</td>
+    <td><audio controls src="samples/ss/MambaX_V2/ss_mambax_v2_1.wav"></audio><div class="transcription">Generated sample one V2.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V2/ss_mambax_v2_2.wav"></audio><div class="transcription">Generated sample two V2.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V2/ss_mambax_v2_3.wav"></audio><div class="transcription">Generated sample three V2.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V2/ss_mambax_v2_4.wav"></audio><div class="transcription">Generated sample four V2.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V2/ss_mambax_v2_5.wav"></audio><div class="transcription">Generated sample five V2.</div></td>
+</tr>
+</table>
+
+
+
+
+<!-- ===== Single Speaker Section ===== -->
+<a name="ms"><h2>Indic Dataset (Unseen Speakers)</h2></a>
+<table>
+	<tr>
+    <td>Ground Truth</td>
+    <td><audio controls src="samples/ss/GT/ss_gt_1.wav"></audio><div class="transcription">Hello, this is sample one.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_2.wav"></audio><div class="transcription">This is sample two transcription.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_3.wav"></audio><div class="transcription">Sample three for testing.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_4.wav"></audio><div class="transcription">Fourth audio sample text.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_5.wav"></audio><div class="transcription">Fifth ground truth audio.</div></td>
+</tr>
+<tr>
+    <td>V1</td>
+    <td><audio controls src="samples/ss/GT/ss_gt_1.wav"></audio><div class="transcription">Hello, this is sample one.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_2.wav"></audio><div class="transcription">This is sample two transcription.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_3.wav"></audio><div class="transcription">Sample three for testing.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_4.wav"></audio><div class="transcription">Fourth audio sample text.</div></td>
+    <td><audio controls src="samples/ss/GT/ss_gt_5.wav"></audio><div class="transcription">Fifth ground truth audio.</div></td>
+</tr>
+<tr>
+    <td>V2</td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_1.wav"></audio><div class="transcription">Hello, this is sample one generated.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_2.wav"></audio><div class="transcription">This is sample two generated.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_3.wav"></audio><div class="transcription">Sample three generated audio.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_4.wav"></audio><div class="transcription">Fourth generated sample.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_5.wav"></audio><div class="transcription">Fifth generated audio sample.</div></td>
+</tr>
+
+<tr>
+    <td>V3</td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_1.wav"></audio><div class="transcription">Hello, this is sample one generated.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_2.wav"></audio><div class="transcription">This is sample two generated.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_3.wav"></audio><div class="transcription">Sample three generated audio.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_4.wav"></audio><div class="transcription">Fourth generated sample.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_5.wav"></audio><div class="transcription">Fifth generated audio sample.</div></td>
+</tr>
+<tr>
+    <td>V4</td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_1.wav"></audio><div class="transcription">Hello, this is sample one generated.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_2.wav"></audio><div class="transcription">This is sample two generated.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_3.wav"></audio><div class="transcription">Sample three generated audio.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_4.wav"></audio><div class="transcription">Fourth generated sample.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V1/ss_mambax_v1_5.wav"></audio><div class="transcription">Fifth generated audio sample.</div></td>
+</tr>
+<tr>
+    <td>IndicMambaX</td>
+    <td><audio controls src="samples/ss/MambaX_V2/ss_mambax_v2_1.wav"></audio><div class="transcription">Generated sample one V2.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V2/ss_mambax_v2_2.wav"></audio><div class="transcription">Generated sample two V2.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V2/ss_mambax_v2_3.wav"></audio><div class="transcription">Generated sample three V2.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V2/ss_mambax_v2_4.wav"></audio><div class="transcription">Generated sample four V2.</div></td>
+    <td><audio controls src="samples/ss/MambaX_V2/ss_mambax_v2_5.wav"></audio><div class="transcription">Generated sample five V2.</div></td>
+</tr>
+</table>
+
+
+</body>
+</html>
